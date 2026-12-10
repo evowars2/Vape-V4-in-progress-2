@@ -289,3 +289,7 @@ tasks.register('prepareInjectionBundle', Sync) {
         println("self-contained injection bundle: ${injectionBundleDirectory.get().asFile}")
     }
 }
+
+repositories {
+    mavenCentral()
+}
